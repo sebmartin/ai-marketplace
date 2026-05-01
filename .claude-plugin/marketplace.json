@@ -13,7 +13,7 @@
         "source": "github",
         "repo": "sebmartin/ai-workspace-plugin"
       },
-      "description": "Thread-based workspace management with specialized agents for long-running AI conversations",
+      "description": "Persistent threads for long-running AI conversations. Plan in your workspace, execute in any repo -- threads follow you everywhere.",
       "author": {
         "name": "Sebastien Martin"
       },
@@ -32,6 +32,18 @@
       "repository": "https://github.com/sebmartin/ai-marketplace",
       "license": "MIT",
       "keywords": ["agents", "architecture", "security", "product", "strategy", "cost"]
+    },
+    {
+      "name": "markdown",
+      "source": "./plugins/markdown",
+      "version": "1.0.0",
+      "description": "Skills and tools for working with markdown -- clipboard formatting, rich text conversion, and more",
+      "author": {
+        "name": "Sebastien Martin"
+      },
+      "repository": "https://github.com/sebmartin/ai-marketplace",
+      "license": "MIT",
+      "keywords": ["clipboard", "rich-text", "formatting", "slack", "copy", "markdown"]
     }
   ]
 }

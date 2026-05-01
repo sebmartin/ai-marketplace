@@ -14,7 +14,7 @@ Add the marketplace in Claude Code:
 
 ### ai-workspace
 
-Thread-based workspace management with specialized agents for long-running AI conversations.
+Persistent threads for long-running AI conversations. Plan in your workspace, execute in any repo -- threads follow you everywhere.
 
 ```
 /plugin install ai-workspace@sebmartin
